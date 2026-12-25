@@ -6,10 +6,16 @@ Verixa tests AI agents by what they do, not only what they say: it rehearses the
 
 This repository holds the public website for Verixa. There is no public download: the container image is not public and this repository has no releases. To request access or a trial key, write to sales@zyvor.dev or use https://zyvor.dev/trial/start.
 
-## License
+## Licence
 
-**Free, with no order** ([Verixa Site Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. This applies where other text here says a paid order is needed.
+**Free** on up to 3 nodes for your own use, production included.\
+**Free to evaluate** for 60 days on any number of nodes (not for production).\
+**Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-Verixa is under the Zyvor Production Licence v2.0. Under the [Free Use Addendum](FREE-USE-ADDENDUM.md), evaluation is free for 60 days on any number of nodes (no production use), and use on up to 3 nodes for your own internal operations, production included, is free; beyond that a paid Order is needed. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Pricing: https://zyvor.dev/pricing · 30-day trial key: https://zyvor.dev/trial/start · Sales: sales@zyvor.dev · https://zyvor.dev/buy
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+[Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
+Earlier releases keep the licence they shipped with.
+
+A 30-day trial key is available from sales@zyvor.dev.
 
 The source repository is private; to request access, write to sales@zyvor.dev.
