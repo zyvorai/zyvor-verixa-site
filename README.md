@@ -2,9 +2,9 @@
 
 # Verixa
 
-Rehearse every action. Ship with evidence.
+Verixa tests AI agents by what they do, not only what they say: it rehearses their actions against a stateful sandbox, injects failures and checks the final state. It is for teams shipping agents that act on real systems. [Website](https://zyvorai.github.io/zyvor-verixa-site/)
 
-This repository hosts the public download page and binary releases for Verixa. The container image is not public. To request access or a trial key, write to sales@zyvor.dev or use https://zyvor.dev/trial/start.
+This repository holds the public website for Verixa. There is no public download: the container image is not public and this repository has no releases. To request access or a trial key, write to sales@zyvor.dev or use https://zyvor.dev/trial/start.
 
 ## License
 
