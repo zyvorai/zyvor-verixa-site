@@ -1,3 +1,5 @@
+<img src="docs/assets/hero.svg" width="100%" alt="Verixa: Rehearse every action. Ship with evidence.">
+
 # Verixa
 
 Rehearse every action. Ship with evidence.
